@@ -1,6 +1,6 @@
 # 🤍 Sophie Caviezel
 
-a minimal, responsive personal landing page for Sophie Caviezel, featuring a profile portrait, Telegram and Fanvue links, and social media profiles
+a minimal, responsive personal landing page for Sophie Caviezel, featuring a profile portrait and links to Fanvue and Telegram
 
 ## tech stack
 
